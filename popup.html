@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>QuickApply</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>QuickApply</h2>
+
+        <!-- Toggle -->
+        <div class="card toggle-card">
+            <span>Enable Autofill</span>
+            <input type="checkbox" id="toggleAutofill" />
+        </div>
+
+        <!-- Profile -->
+        <div class="card">
+            <h3>User Profile</h3>
+            <input type="text" id="userName" placeholder="Your Name">
+            <input type="email" id="userEmail" placeholder="Your Email">
+            <button id="saveProfile">Save Profile</button>
+            <p id="statusMsg"></p>
+        </div>
+
+        <!-- Jobs -->
+        <div class="card">
+            <input type="text" id="jobTitle" placeholder="Enter Job Title">
+            <button id="saveJob">Save Job</button>
+            <ul id="jobList"></ul>
+        </div>
+
+        <!-- Autofill -->
+        <button id="runAutofill">Run Autofill</button>
+
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
